@@ -1,14 +1,15 @@
 % -*- mode: latex; -*- mustache tags: {{=« »=}} «! the '&' below prevents HTML escaping. »
 \ifx\wholebook\relax\else
 
-	\documentclass[10pt,twoside,english]{_support/latex/sbabook/sbabook}
-  \usepackage{import}
-  \subimport{_support/latex/}{common.tex}
+\documentclass[10pt,twoside,english]{_support/latex/sbabook/sbabook.bod}
+\usepackage{import}
+\subimport{_support/latex/}{common.tex}
 
-  \hypersetup{pdfinfo = {
+\hypersetup{pdfinfo = {
     Title = {«& title»},
     Author = {«& attribution»},
     Keywords = {pharo, smalltalk}}}
+  \InputIfFileExists{_support/latex/custom.tex}{}{}% the changes of the book, see doc/book-layout.md
   \begin{document}
 \fi
 
@@ -16,7 +17,7 @@
 \chapterprecis{«& attribution»}
 
 «& content»
-
+s
 \ifx\wholebook\relax\else
 \end{document}
 \fi

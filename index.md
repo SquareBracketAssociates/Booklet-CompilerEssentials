@@ -1,1 +1,1 @@
-<!inputFile|path=Chapters/Chapter1/stack-machine.md!><!inputFile|path=Chapters/Chapter2/register-machine.md!><!inputFile|path=Chapters/Chapter3/ssa.md!><!inputFile|path=Chapters/Chapter4/transformations.md!>
+<!inputFile|path=Chapters/module-A-intro/Compilers101.md!><!inputFile|path=Chapters/module-B-code-representation-101/CodeRepresentation.md!><!inputFile|path=Chapters/module-C-control-flow/ControlFlow.md!>
